@@ -1,0 +1,11 @@
+# Install in .venv-deepseek-ocr only. Install a Blackwell-compatible Torch first.
+transformers==4.46.3
+tokenizers==0.20.3
+accelerate
+safetensors
+einops
+addict
+easydict
+pillow
+tqdm
+pandas

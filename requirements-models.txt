@@ -1,0 +1,10 @@
+accelerate>=0.30
+emoji>=2.0
+evaluate>=0.4
+open-clip-torch>=2.24
+scikit-learn>=1.4
+sentencepiece>=0.2
+timm>=1.0
+torch>=2.3
+torchvision>=0.18
+transformers>=4.41

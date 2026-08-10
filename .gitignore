@@ -1,0 +1,38 @@
+# Python environments
+.venv/
+.venv-paddle/
+.venv-deepseek-ocr/
+__pycache__/
+*.py[cod]
+
+# Large/derived data (regenerable from scripts/prepare_dataset.py + raw sources)
+data/cache/
+data/processed/*.csv
+data/processed/*.json
+data/processed/.kfold_cache/
+
+# Raw tweet images: not redistributable (Twitter ToS -- dataset READMEs publish
+# tweet IDs only, not media) and too large for git anyway. Stays on disk.
+images/
+
+# Old/unused exploratory datasets, kept locally but not part of the
+# Toraman22-based pipeline this repo documents.
+other-data/
+dataset_v1/
+
+# Raw dataset TSVs contain hydrated tweet text. The LREC paper states the
+# official release is tweet-ID-only "in compliance with Twitter's Terms and
+# Conditions" -- keep these local (scripts/prepare_dataset.py needs them) but
+# do not redistribute via this repo. readme.md (schema/citation docs, no
+# tweet content) stays tracked.
+dataset_v2/*.tsv
+
+# Experiment outputs: keep configs, metrics, predictions, and kfold summaries
+# (small, valuable) but exclude the actual model checkpoint weights (huge --
+# each fold's final_model/best_model is ~400MB+, and there are hundreds of
+# them under results/kfold/).
+results/**/best_model/
+results/**/final_model/
+
+.DS_Store
+dataset_v2/.~lock.*
